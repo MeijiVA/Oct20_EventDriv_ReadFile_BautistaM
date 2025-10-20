@@ -68,28 +68,48 @@ namespace Oct20_EventDriv_BautistaM
             return p;
         }
 
-        private void DisplayToList(string path)
-        {
-            using (StreamReader sr = File.OpenText(path))
-            {
-                string _getText = "";
-                while ((_getText = sr.ReadLine()) != null)
-                {
-                    Console.WriteLine(_getText);
-                    lvShowText.Items.Add(_getText);
-                }
-            }
-        }
-
-
         private void btnFind_Click(object sender, EventArgs e)
         {
            this.path = GetPath();
+            MessageBox.Show("Data Inserted.");
         }
+
+        private void DisplayToList(string path)
+        {
+            try
+            {
+                lvShowText.Clear();
+                using (StreamReader sr = File.OpenText(path))
+                {
+                    string _getText = "";
+                    while ((_getText = sr.ReadLine()) != null)
+                    {
+                        Console.WriteLine(_getText);
+                        lvShowText.Items.Add(_getText);
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+
+        }
+
 
         private void Upload_Click(object sender, EventArgs e)
         {
             DisplayToList(this.path);
+        }
+
+        private void btnRegister_Click(object sender, EventArgs e)
+        {
+            FrmRegistration frm = new FrmRegistration();
+            this.Hide();
+            if (frm.ShowDialog() == DialogResult.OK)
+            {
+                this.Show();
+            }
         }
     }
 }
