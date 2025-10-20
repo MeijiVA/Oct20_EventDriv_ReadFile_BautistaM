@@ -49,6 +49,7 @@
             this.label8 = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
             this.label10 = new System.Windows.Forms.Label();
+            this.btnRecord = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnRegister
@@ -277,12 +278,27 @@
             this.label10.TabIndex = 21;
             this.label10.Text = "Con. Num.:";
             // 
+            // btnRecord
+            // 
+            this.btnRecord.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.btnRecord.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.btnRecord.FlatAppearance.BorderSize = 0;
+            this.btnRecord.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRecord.ForeColor = System.Drawing.Color.White;
+            this.btnRecord.Location = new System.Drawing.Point(494, 210);
+            this.btnRecord.Name = "btnRecord";
+            this.btnRecord.Size = new System.Drawing.Size(126, 40);
+            this.btnRecord.TabIndex = 22;
+            this.btnRecord.Text = "Records";
+            this.btnRecord.UseVisualStyleBackColor = false;
+            // 
             // FrmRegistration
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::Oct20_EventDriv_BautistaM.Properties.Resources.pngtree_blue_desktop_wallpaper_with_bokeh_light_bg_shiny_illustration_photo_image_13267726;
             this.ClientSize = new System.Drawing.Size(632, 262);
+            this.Controls.Add(this.btnRecord);
             this.Controls.Add(this.label10);
             this.Controls.Add(this.label9);
             this.Controls.Add(this.label8);
@@ -339,6 +355,7 @@
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Label label10;
+        private System.Windows.Forms.Button btnRecord;
     }
 }
 
