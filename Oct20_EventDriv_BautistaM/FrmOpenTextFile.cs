@@ -39,5 +39,11 @@ namespace Oct20_EventDriv_BautistaM
         {
             DisplayToList();
         }
+
+        private void btnRegForm_Click(object sender, EventArgs e)
+        {
+            FrmRegistration form = new FrmRegistration();
+            form.ShowDialog();
+        }
     }
 }

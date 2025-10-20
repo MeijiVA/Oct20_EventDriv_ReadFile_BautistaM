@@ -1,4 +1,4 @@
-﻿namespace Oct15_FormRegistration_BautistsaM
+﻿namespace Oct20_EventDriv_BautistaM
 {
     partial class FrmRegistration
     {
@@ -58,7 +58,7 @@
             this.btnRegister.FlatAppearance.BorderSize = 0;
             this.btnRegister.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRegister.ForeColor = System.Drawing.Color.White;
-            this.btnRegister.Location = new System.Drawing.Point(172, 210);
+            this.btnRegister.Location = new System.Drawing.Point(244, 210);
             this.btnRegister.Name = "btnRegister";
             this.btnRegister.Size = new System.Drawing.Size(126, 40);
             this.btnRegister.TabIndex = 0;

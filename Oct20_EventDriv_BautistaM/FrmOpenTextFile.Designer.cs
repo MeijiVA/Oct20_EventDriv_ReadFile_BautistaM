@@ -66,6 +66,7 @@
             this.btnRegForm.TabIndex = 2;
             this.btnRegForm.Text = "Open Register Form";
             this.btnRegForm.UseVisualStyleBackColor = true;
+            this.btnRegForm.Click += new System.EventHandler(this.btnRegForm_Click);
             // 
             // FrmOpenTextFile
             // 

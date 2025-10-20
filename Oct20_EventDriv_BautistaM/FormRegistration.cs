@@ -9,7 +9,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Oct15_FormRegistration_BautistsaM
+namespace Oct20_EventDriv_BautistaM
 {
     public partial class FrmRegistration : Form
     {
@@ -17,6 +17,7 @@ namespace Oct15_FormRegistration_BautistsaM
         {
             InitializeComponent();
         }
+
         public Point mouseLoc;
         public Point bottleMouse;
         private void Form1_Load(object sender, EventArgs e)
@@ -51,7 +52,7 @@ namespace Oct15_FormRegistration_BautistsaM
 
         private void btnRegister_Click(object sender, EventArgs e)
         {
-            string name = "//" +txtStudentNum.Text + ".txt";
+            string name = "//" + txtStudentNum.Text + ".txt";
             string[] toWrite = new string[7];
             toWrite[0] = "Student No.:" + txtStudentNum.Text;
             toWrite[1] = "Name    :" + txtLName.Text + ", " + txtFName.Text + " " + txtMName.Text;
