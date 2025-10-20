@@ -19,7 +19,7 @@ namespace Oct20_EventDriv_BautistaM
         }
         private void DisplayToList()
         {
-            openFileDialog1.InitialDirectory = @"C:\";
+            openFileDialog1.InitialDirectory = System.IO.Path.GetDirectoryName(Application.ExecutablePath);
             openFileDialog1.Title = "Browse Text Files";
             openFileDialog1.DefaultExt = "txt";
             openFileDialog1.Filter = "txt files (*.txt)|*.txt|All files (*.*)|*.*";

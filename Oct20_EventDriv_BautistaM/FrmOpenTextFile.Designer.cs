@@ -31,7 +31,7 @@
             this.lvShowText = new System.Windows.Forms.ListView();
             this.btnOpen = new System.Windows.Forms.Button();
             this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
-            this.btnRegForm = new System.Windows.Forms.Button();
+            this.btnRecordForm = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // lvShowText
@@ -58,15 +58,15 @@
             // 
             this.openFileDialog1.FileName = "openFileDialog1";
             // 
-            // btnRegForm
+            // btnRecordForm
             // 
-            this.btnRegForm.Location = new System.Drawing.Point(242, 318);
-            this.btnRegForm.Name = "btnRegForm";
-            this.btnRegForm.Size = new System.Drawing.Size(126, 59);
-            this.btnRegForm.TabIndex = 2;
-            this.btnRegForm.Text = "Open Register Form";
-            this.btnRegForm.UseVisualStyleBackColor = true;
-            this.btnRegForm.Click += new System.EventHandler(this.btnRegForm_Click);
+            this.btnRecordForm.Location = new System.Drawing.Point(242, 318);
+            this.btnRecordForm.Name = "btnRecordForm";
+            this.btnRecordForm.Size = new System.Drawing.Size(126, 59);
+            this.btnRecordForm.TabIndex = 2;
+            this.btnRecordForm.Text = "Open Records";
+            this.btnRecordForm.UseVisualStyleBackColor = true;
+            this.btnRecordForm.Click += new System.EventHandler(this.btnRegForm_Click);
             // 
             // FrmOpenTextFile
             // 
@@ -74,7 +74,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::Oct20_EventDriv_BautistaM.Properties.Resources.pngtree_blue_desktop_wallpaper_with_bokeh_light_bg_shiny_illustration_photo_image_13267726;
             this.ClientSize = new System.Drawing.Size(459, 389);
-            this.Controls.Add(this.btnRegForm);
+            this.Controls.Add(this.btnRecordForm);
             this.Controls.Add(this.btnOpen);
             this.Controls.Add(this.lvShowText);
             this.Name = "FrmOpenTextFile";
@@ -88,7 +88,7 @@
         private System.Windows.Forms.ListView lvShowText;
         private System.Windows.Forms.Button btnOpen;
         private System.Windows.Forms.OpenFileDialog openFileDialog1;
-        private System.Windows.Forms.Button btnRegForm;
+        private System.Windows.Forms.Button btnRecordForm;
     }
 }
 

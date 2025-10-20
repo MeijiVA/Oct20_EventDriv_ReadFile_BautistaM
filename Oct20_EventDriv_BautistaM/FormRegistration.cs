@@ -42,6 +42,7 @@ namespace Oct20_EventDriv_BautistaM
 
         private void btnClose_Click(object sender, EventArgs e)
         {
+            DialogResult = DialogResult.OK;
             this.Close();
         }
 
@@ -71,6 +72,16 @@ namespace Oct20_EventDriv_BautistaM
                 i++;
             }
             streamWriter.Close();
+            MessageBox.Show("Account Registered.");
+            txtStudentNum.Text = "";
+            txtLName.Text = "";
+            txtFName.Text = "";
+            txtMName.Text = "";
+            cBoxProgram.Text = "";
+            cBoxGender.Text = "";
+            txtAge.Text = "";
+            dtpDate.Text = "";
+            txtContactNum.Text = "";
         }    
 
     }//class
