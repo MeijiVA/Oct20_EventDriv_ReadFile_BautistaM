@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -53,6 +54,42 @@ namespace Oct20_EventDriv_BautistaM
         private void label1_Click(object sender, EventArgs e)
         {
 
+        }
+
+        public string path;
+        private string GetPath()
+        {
+            openFileDialog1.InitialDirectory = System.IO.Path.GetDirectoryName(Application.ExecutablePath);
+            openFileDialog1.Title = "Browse Text Files";
+            openFileDialog1.DefaultExt = "txt";
+            openFileDialog1.Filter = "txt files (*.txt)|*.txt|All files (*.*)|*.*";
+            openFileDialog1.ShowDialog();
+            String p = openFileDialog1.FileName;
+            return p;
+        }
+
+        private void DisplayToList(string path)
+        {
+            using (StreamReader sr = File.OpenText(path))
+            {
+                string _getText = "";
+                while ((_getText = sr.ReadLine()) != null)
+                {
+                    Console.WriteLine(_getText);
+                    lvShowText.Items.Add(_getText);
+                }
+            }
+        }
+
+
+        private void btnFind_Click(object sender, EventArgs e)
+        {
+           this.path = GetPath();
+        }
+
+        private void Upload_Click(object sender, EventArgs e)
+        {
+            DisplayToList(this.path);
         }
     }
 }

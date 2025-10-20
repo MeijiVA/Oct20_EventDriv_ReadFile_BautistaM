@@ -88,6 +88,11 @@ namespace Oct20_EventDriv_BautistaM
         {
 
         }
+
+        private void btnRecord_Click(object sender, EventArgs e)
+        {
+
+        }
     }//class
 }//namespace
 

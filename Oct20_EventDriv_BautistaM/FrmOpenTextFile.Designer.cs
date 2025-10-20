@@ -48,12 +48,17 @@
             // 
             // btnOpen
             // 
+            this.btnOpen.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(7)))), ((int)(((byte)(96)))));
+            this.btnOpen.FlatAppearance.BorderSize = 0;
+            this.btnOpen.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnOpen.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOpen.ForeColor = System.Drawing.Color.White;
             this.btnOpen.Location = new System.Drawing.Point(95, 318);
             this.btnOpen.Name = "btnOpen";
             this.btnOpen.Size = new System.Drawing.Size(126, 59);
             this.btnOpen.TabIndex = 1;
             this.btnOpen.Text = "Open";
-            this.btnOpen.UseVisualStyleBackColor = true;
+            this.btnOpen.UseVisualStyleBackColor = false;
             this.btnOpen.Click += new System.EventHandler(this.btnOpen_Click);
             // 
             // openFileDialog1
@@ -62,12 +67,17 @@
             // 
             // btnRecordForm
             // 
+            this.btnRecordForm.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(7)))), ((int)(((byte)(96)))));
+            this.btnRecordForm.FlatAppearance.BorderSize = 0;
+            this.btnRecordForm.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRecordForm.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRecordForm.ForeColor = System.Drawing.Color.White;
             this.btnRecordForm.Location = new System.Drawing.Point(242, 318);
             this.btnRecordForm.Name = "btnRecordForm";
             this.btnRecordForm.Size = new System.Drawing.Size(126, 59);
             this.btnRecordForm.TabIndex = 2;
             this.btnRecordForm.Text = "Open Records";
-            this.btnRecordForm.UseVisualStyleBackColor = true;
+            this.btnRecordForm.UseVisualStyleBackColor = false;
             this.btnRecordForm.Click += new System.EventHandler(this.btnRegForm_Click);
             // 
             // btnClose
@@ -94,7 +104,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(462, 33);
             this.label1.TabIndex = 5;
-            this.label1.Text = "   View Record";
+            this.label1.Text = "   Open Text File";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.label1.Click += new System.EventHandler(this.label1_Click);
             this.label1.MouseDown += new System.Windows.Forms.MouseEventHandler(this.label1_MouseDown);

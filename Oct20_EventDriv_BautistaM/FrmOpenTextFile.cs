@@ -42,7 +42,7 @@ namespace Oct20_EventDriv_BautistaM
 
         private void btnRegForm_Click(object sender, EventArgs e)
         {
-            FrmRegistration form = new FrmRegistration();
+            FrmStudentRecord form = new FrmStudentRecord();
             this.Hide();
             if(form.ShowDialog() == DialogResult.OK)
             {
