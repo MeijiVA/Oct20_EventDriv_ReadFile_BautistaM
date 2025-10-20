@@ -89,10 +89,11 @@
             this.label1.ForeColor = System.Drawing.Color.White;
             this.label1.Location = new System.Drawing.Point(1, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(643, 33);
+            this.label1.Size = new System.Drawing.Size(631, 33);
             this.label1.TabIndex = 2;
             this.label1.Text = "   Registration";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // txtStudentNum
             // 

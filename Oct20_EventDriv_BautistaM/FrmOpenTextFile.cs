@@ -49,5 +49,38 @@ namespace Oct20_EventDriv_BautistaM
                 this.Show();
             }
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void FrmOpenTextFile_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            DialogResult = DialogResult.OK;
+            this.Close();
+        }
+
+        public Point mouseLoc;
+        public Point bottleMouse;
+        private void label1_MouseDown(object sender, MouseEventArgs e)
+        {
+            mouseLoc = new Point(-e.X, -e.Y);
+        }
+
+        private void label1_MouseMove(object sender, MouseEventArgs e)
+        {
+            if (e.Button == MouseButtons.Left)//checks if left mouse button is held or pressed : D
+            {
+                Point mousePose = Control.MousePosition;//point var of mouse cursor from topleft corner of sccreen
+                mousePose.Offset(mouseLoc.X, mouseLoc.Y);//translates point depending on the location of mouseLoc
+                Location = mousePose;//forms location is moved depending on the location of the point variable 
+            }
+        }
     }
 }
