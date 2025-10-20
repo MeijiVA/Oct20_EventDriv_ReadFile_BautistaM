@@ -30,6 +30,8 @@
         {
             this.lvShowText = new System.Windows.Forms.ListView();
             this.btnOpen = new System.Windows.Forms.Button();
+            this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
+            this.btnRegForm = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // lvShowText
@@ -40,21 +42,38 @@
             this.lvShowText.Size = new System.Drawing.Size(435, 286);
             this.lvShowText.TabIndex = 0;
             this.lvShowText.UseCompatibleStateImageBehavior = false;
+            this.lvShowText.View = System.Windows.Forms.View.List;
             // 
             // btnOpen
             // 
-            this.btnOpen.Location = new System.Drawing.Point(165, 318);
+            this.btnOpen.Location = new System.Drawing.Point(95, 318);
             this.btnOpen.Name = "btnOpen";
             this.btnOpen.Size = new System.Drawing.Size(126, 59);
             this.btnOpen.TabIndex = 1;
             this.btnOpen.Text = "Open";
             this.btnOpen.UseVisualStyleBackColor = true;
+            this.btnOpen.Click += new System.EventHandler(this.btnOpen_Click);
+            // 
+            // openFileDialog1
+            // 
+            this.openFileDialog1.FileName = "openFileDialog1";
+            // 
+            // btnRegForm
+            // 
+            this.btnRegForm.Location = new System.Drawing.Point(242, 318);
+            this.btnRegForm.Name = "btnRegForm";
+            this.btnRegForm.Size = new System.Drawing.Size(126, 59);
+            this.btnRegForm.TabIndex = 2;
+            this.btnRegForm.Text = "Open Register Form";
+            this.btnRegForm.UseVisualStyleBackColor = true;
             // 
             // FrmOpenTextFile
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackgroundImage = global::Oct20_EventDriv_BautistaM.Properties.Resources.pngtree_blue_desktop_wallpaper_with_bokeh_light_bg_shiny_illustration_photo_image_13267726;
             this.ClientSize = new System.Drawing.Size(459, 389);
+            this.Controls.Add(this.btnRegForm);
             this.Controls.Add(this.btnOpen);
             this.Controls.Add(this.lvShowText);
             this.Name = "FrmOpenTextFile";
@@ -67,6 +86,8 @@
 
         private System.Windows.Forms.ListView lvShowText;
         private System.Windows.Forms.Button btnOpen;
+        private System.Windows.Forms.OpenFileDialog openFileDialog1;
+        private System.Windows.Forms.Button btnRegForm;
     }
 }
 
